@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;700&display=swap');
+
+:root {
+--color-white: #ffffff;
+--color-purple900: #510B61;
+--color-purple300: #A782B1;
+--color-purple100: #F7F2F7;
+--color-pink600: #E1228A;
+--color-orange400: #E99646;
+--gradient1: linear-gradient(90deg, #510B61 0%, #A782B1 50%, #F7F2F7 100%);
+--preset1b-size:56px;
+--preset1b-line:85%;
+--preset1b-space:0.02em;
+--preset1b-weight:700;
+--preset2b-size:40px;
+--preset2b-line:85%;
+--preset2b-space:0.02em;
+--preset2b-weight:700;
+--preset3m-size:19px;
+--preset3m-line:135%;
+--preset3m-space:0.03em;
+--preset3m-weight:500;
+--preset4b-size:17px;
+--preset4b-line:100%;
+--preset4b-space:0.03em;
+--preset4b-weight:700;
+--preset4m-size:17px;
+--preset4m-line:130%;
+--preset4m-space:0.04em;
+--preset4m-weight:500;
+--preset4r-size:17px;
+--preset4r-line:100%;
+--preset4r-space:0.04em;
+--preset4r-weight:400;
+--fontfamily-league: 'League Spartan', sans-serif;
+}
+
+*{
+    font-family: var(--fontfamily-league);
+}
+
+/*font*/
+
+.preset1{
+    font-size:ar(--preset1b-size);
+    font-weight: var(--preset1b-weight);
+    line-height: var(--preset1b-line);
+    letter-spacing: var(--preset1b-space);
+    margin: 0;
+}
+
+.preset2{
+    font-size:ar(--preset2b-size);
+    font-weight: var(--preset2b-weight);
+    line-height: var(--preset2b-line);
+    letter-spacing: var(--preset2b-space);
+    margin: 0;
+}
+
+.preset3{
+    font-size:ar(--preset3m-size);
+    font-weight: var(--preset3m-weight);
+    line-height: var(--preset3m-line);
+    letter-spacing: var(--preset3m-space);
+    margin: 0;
+}
+
+.preset4b{
+    font-size:ar(--preset4b-size);
+    font-weight: var(--preset4b-weight);
+    line-height: var(--preset4b-line);
+    letter-spacing: var(--preset4b-space);
+    margin: 0;
+}
+
+.preset4r{
+    font-size:ar(--preset4r-size);
+    font-weight: var(--preset4r-weight);
+    line-height: var(--preset4r-line);
+    letter-spacing: var(--preset4r-space);
+    margin: 0;
+}
+
+.preset4m{
+    font-size:ar(--preset4m-size);
+    font-weight: var(--preset4m-weight);
+    line-height: var(--preset4m-line);
+    letter-spacing: var(--preset4m-space);
+    margin: 0;
+}
+
+.white{color: var(--color-white);}
+.pink400{color: var(--color-pink600);}
+.purple900{color: var(--color-purple900);}
+.purple300{color: var(--color-purple300);}
+
+
+html,body{
+    margin: 0;
+    height: auto;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container{
+    width: 327px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    justify-items: start;
+    align-items: start;
+    margin: 50px auto;
+}
+
+.header-container{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.reviews-container{
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.review-card{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: start;
+    align-items: start;
+}
+
+.review-header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background-color: var(--color-purple100);
+    width: 327px;
+    height: 78px;
+}
+
+.starts-container{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: start;
+    align-items: center;
+}
+
+.starts{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.starts img{
+    width: 16.55px;
+    height: 15.77px;
+}
+
+.testimonials-container{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: 16px;
+}
+
+.testimonial-card{
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-purple900);
+    border-radius: 8px;
+}
+
+.testimonial-content{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: start;
+    justify-content: start;
+}
+
+.user-info{
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: center;
+    gap: 24px;
+}
+
+.user-info img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.user-details{
+    display: flex;
+    flex-direction: column;
+}
+
+
+
